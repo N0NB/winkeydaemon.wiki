@@ -39,3 +39,7 @@ As of Ver 1.0.9 the documentation is contained in the script as Perl POD (Plain 
 ## ChangeLog
 
 [Commits](https://github.com/N0NB/winkeydaemon/commits/master)
+
+## Repository
+
+[winkeydaemon](https://github.com/N0NB/winkeydaemon)
